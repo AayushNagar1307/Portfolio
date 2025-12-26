@@ -1,0 +1,297 @@
+/* Root and Body Styles */
+:root {
+  --primary-dark: #1e293b;
+  --primary-dark-light: #2c3e50;
+  --text-secondary: #475569;
+  --text-tertiary: #64748b;
+  --text-light: #94a3b8;
+  --text-lighter: #cbd5e1;
+  --text-lightest: #f1f5f9;
+  --bg-light: #f8fafc;
+  --bg-white: #ffffff;
+  --accent-blue: #2563eb;
+  --accent-light-blue: #dbeafe;
+  --accent-dark-blue: #1e40af;
+  --color-gradient-purple: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --color-gradient-pink: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --color-gradient-cyan: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --color-gradient-orange: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+  --color-gradient-teal: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+  --color-gradient-peach: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  --color-gradient-mint: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  --color-gradient-yellow: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+  --color-gradient-red: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+}
+
+body {
+  box-sizing: border-box;
+}
+
+/* Background Colors */
+.bg-white {
+  background-color: var(--bg-white);
+}
+
+.bg-light {
+  background-color: var(--bg-light);
+}
+
+.bg-dark {
+  background-color: var(--primary-dark);
+}
+
+/* Text Colors */
+.text-primary {
+  color: var(--primary-dark);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-tertiary {
+  color: var(--text-tertiary);
+}
+
+.text-light {
+  color: var(--text-light);
+}
+
+.text-lighter {
+  color: var(--text-lighter);
+}
+
+.text-lightest {
+  color: var(--text-lightest);
+}
+
+/* Specific Element Colors */
+.nav-brand {
+  color: var(--primary-dark);
+}
+
+.nav-link {
+  color: var(--text-secondary);
+}
+
+.nav-link:hover {
+  color: var(--accent-blue);
+  transition: color 0.3s ease;
+}
+
+.section-title {
+  color: var(--primary-dark);
+}
+
+.profile-name {
+  color: var(--primary-dark);
+}
+
+.profile-title {
+  color: var(--text-secondary);
+}
+
+.intro-text {
+  color: var(--text-secondary);
+}
+
+.card-title {
+  color: var(--primary-dark);
+}
+
+.card-subtitle {
+  color: var(--text-secondary);
+}
+
+.card-text {
+  color: var(--text-tertiary);
+}
+
+.footer-section-title {
+  color: var(--text-lightest);
+}
+
+.footer-text {
+  color: var(--text-lighter);
+}
+
+/* Background Gradients */
+.gradient-purple {
+  background: var(--color-gradient-purple);
+}
+
+.gradient-pink {
+  background: var(--color-gradient-pink);
+}
+
+.gradient-cyan {
+  background: var(--color-gradient-cyan);
+}
+
+.gradient-orange {
+  background: var(--color-gradient-orange);
+}
+
+.gradient-teal {
+  background: var(--color-gradient-teal);
+}
+
+.gradient-peach {
+  background: var(--color-gradient-peach);
+}
+
+.gradient-mint {
+  background: var(--color-gradient-mint);
+}
+
+.gradient-yellow {
+  background: var(--color-gradient-yellow);
+}
+
+.gradient-red {
+  background: var(--color-gradient-red);
+}
+
+/* Card Styles */
+.section-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Links */
+.contact-link {
+  background-color: var(--bg-light);
+  color: var(--text-secondary);
+}
+
+.contact-link:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Button Styles */
+.btn-primary {
+  background: var(--color-gradient-purple);
+  color: var(--bg-white);
+  padding: 12px 24px;
+  border-radius: 8px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon Container Styles */
+.icon-container {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+}
+
+.icon-container-purple {
+  background: var(--color-gradient-purple);
+}
+
+.icon-container-pink {
+  background: var(--color-gradient-pink);
+}
+
+.icon-container-cyan {
+  background: var(--color-gradient-cyan);
+}
+
+.icon-container-teal {
+  background: var(--color-gradient-teal);
+}
+
+.icon-container-peach {
+  background: var(--color-gradient-peach);
+}
+
+.icon-container-mint {
+  background: var(--color-gradient-mint);
+}
+
+.icon-container-yellow {
+  background: var(--color-gradient-yellow);
+}
+
+.icon-container-red {
+  background: var(--color-gradient-red);
+}
+
+.icon-text-white {
+  color: white;
+}
+
+.icon-text-gray {
+  color: #4b5563;
+}
+
+/* Skill Tags */
+.skill-tag {
+  background-color: var(--accent-light-blue);
+  color: var(--accent-dark-blue);
+}
+
+/* Small Icon Container */
+.small-icon-container {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+}
+
+.small-icon-container-orange {
+  background: var(--color-gradient-orange);
+}
+
+.small-icon-container-teal {
+  background: var(--color-gradient-teal);
+}
+
+.small-icon-text-white {
+  font-size: 1.125rem;
+  color: white;
+}
+
+/* Image Styles */
+.img-full-width {
+  width: 100%;
+}
+
+.img-skill {
+  width: 64px;
+  height: 64px;
+}
+
+.img-education {
+  width: 90px;
+}
+
+/* Smooth Scroll */
+.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+/* Border Styles */
+.border-bottom-light {
+  border-color: var(--text-secondary);
+}
+
+/* Special container for profile photo background */
+.profile-photo-container {
+  background: var(--color-gradient-purple);
+}
